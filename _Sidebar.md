@@ -3,7 +3,7 @@
 
 ## Documentación
 
-* Practica 0
+* [Practica 0](https://github.com/JuJoarias/LTAW-Practicas/tree/main/P0)
 * Practica 1
 * Practica 2
 * Practica 3
