@@ -1,8 +1,5 @@
-Welcome to the LTAW-Practicas wiki!
-
-Probando edicion de la wiki
-
-**Texto en negrita**
+# Wiki de mis practicas de LTAW
+Aquí documentare todas mis practicas de la asignatura de LTAW del curso 23-24
 
 ![](https://github.com/JuJoarias/LTAW-Practicas/blob/main/P0/Ejercicio2-img1.gif?raw=true)
 
