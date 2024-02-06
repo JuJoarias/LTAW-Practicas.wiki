@@ -12,3 +12,5 @@ Aquí documentare todas mis practicas de la asignatura de LTAW del curso 23-24
 * Panel lateral índice, desde el que se irán poniendo los enlaces a las documentaciones de las prácticas
 * Enlaces: Recopilación de enlaces externos que consideres importantes, relacionados con la información contenida en esta página principal
 * Licencia: Para indicar las condiciones de uso del material incluido en la documentación. (Ej. yo en mis documentaciones utilizo la licencia libre CC-By-SA
+
+## Practica 0
