@@ -29,7 +29,13 @@ Aquí documentare todas mis practicas de la asignatura de LTAW del curso 23-24
 * **Edad**: 21
 * **Cumpleaños**: 13/11/2002
 #### Educacion
+* _Bachillerato_: Bachillerato de ciencias en el IES Atenea
+* _Grado_: Grado en ingenieria en sistemas audiovisuales y multimedia
+* _Curso_: Curso de entrenador de primer nivel
 #### Intereses
+* Baloncesto
+* Lectura
+* Programacion
 #### Experiencia laboral
 
 | Trabajos  | Fechas |
