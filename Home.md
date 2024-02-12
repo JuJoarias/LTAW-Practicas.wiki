@@ -6,6 +6,9 @@ Aquí documentare todas mis practicas de la asignatura de LTAW del curso 23-24
 ## Contenidos
 * [Practica 0](#practica-0)
   * CV
+  * Mi equipo
+  * Enlaces
+  * Licencia
 
 ## Por hacer
 
