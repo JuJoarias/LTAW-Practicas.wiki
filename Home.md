@@ -21,3 +21,16 @@ Aquí documentare todas mis practicas de la asignatura de LTAW del curso 23-24
 * Licencia: Para indicar las condiciones de uso del material incluido en la documentación. (Ej. yo en mis documentaciones utilizo la licencia libre CC-By-SA
 
 ## Practica 0
+
+### CV
+
+#### Mis datos
+#### Educacion
+#### Intereses
+#### Experiencia laboral
+
+### Mi equipo
+
+### Enlaces
+
+### Licencias
