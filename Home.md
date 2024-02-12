@@ -25,9 +25,17 @@ Aquí documentare todas mis practicas de la asignatura de LTAW del curso 23-24
 ### CV
 
 #### Mis datos
+* **Nombre**: Juan José Arias Rojas
+* **Edad**: 21
+* **Cumpleaños**: 13/11/2002
 #### Educacion
 #### Intereses
 #### Experiencia laboral
+
+| Trabajos  | Fechas |
+| ------------- | ------------- |
+| Content Cell  | Content Cell  |
+| Content Cell  | Content Cell  |
 
 ### Mi equipo
 #### Hardware
