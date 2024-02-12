@@ -30,6 +30,9 @@ Aquí documentare todas mis practicas de la asignatura de LTAW del curso 23-24
 #### Experiencia laboral
 
 ### Mi equipo
+#### Hardware
+#### SO
+#### Perifericos
 
 ### Enlaces
 
