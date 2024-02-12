@@ -33,6 +33,7 @@ Aquí documentare todas mis practicas de la asignatura de LTAW del curso 23-24
 * Baloncesto
 * Lectura
 * Programacion
+* Star Wars
 #### Experiencia laboral
 
 | Trabajos  | Fechas |
