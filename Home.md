@@ -3,6 +3,10 @@ Aquí documentare todas mis practicas de la asignatura de LTAW del curso 23-24
 
 ![](https://github.com/JuJoarias/LTAW-Practicas/blob/main/P0/Ejercicio2-img1.gif?raw=true)
 
+## Contenidos
+* [Practica 0](#practica-0)
+  * CV
+
 ## Por hacer
 
 * Portada o cabecera general (para saber en qué lugar de la wiki estamos)
