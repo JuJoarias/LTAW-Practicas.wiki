@@ -5,10 +5,10 @@ Aquí documentare todas mis practicas de la asignatura de LTAW del curso 23-24
 
 ## Contenidos
 * [Practica 0](#practica-0)
-  * [CV](
-  * Mi equipo
-  * Enlaces
-  * Licencia
+  * [CV](https://github.com/JuJoarias/LTAW-Practicas/wiki#cv)
+  * [Mi equipo](https://github.com/JuJoarias/LTAW-Practicas/wiki#mi-equipo)
+  * [Enlaces](https://github.com/JuJoarias/LTAW-Practicas/wiki#enlaces)
+  * [Licencias](https://github.com/JuJoarias/LTAW-Practicas/wiki#licencias)
 
 ## Por hacer
 
