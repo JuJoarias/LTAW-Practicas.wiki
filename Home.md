@@ -49,5 +49,5 @@ Aquí documentare todas mis practicas de la asignatura de LTAW del curso 23-24
 #### Perifericos
 
 ### Enlaces
-
+[Linkedin]()
 ### Licencias
