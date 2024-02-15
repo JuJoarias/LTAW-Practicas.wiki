@@ -46,7 +46,7 @@ Aquí documentare todas mis practicas de la asignatura de LTAW del curso 23-24
 * Ordenador: Portatil MSI GP66 Leopard 10EU
 * Procesador: i7-10870H
 * RAM: 16 GB
-* Memoria: 1T
+* Memoria: SSD 1T
 #### SO
 Windos 11
 #### Perifericos
