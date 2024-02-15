@@ -43,8 +43,16 @@ Aquí documentare todas mis practicas de la asignatura de LTAW del curso 23-24
 
 ### Mi equipo
 #### Hardware
+* Ordenador: Portatil MSI GP66 Leopard 10EU
+* Procesador: i7-10870H
+* RAM: 16 GB
+* Memoria: 1T
 #### SO
+Windos 11
 #### Perifericos
+* Pantalla externa: Monitor SAMSUNG 3840x2160, 60Hz
+* Teclado: Redragon K552
+* Raton: SteelSeries Prime
 
 ### Enlaces
 [Linkedin](https://www.linkedin.com/in/juan-jos%C3%A9-arias-rojas-a768a7260/)
