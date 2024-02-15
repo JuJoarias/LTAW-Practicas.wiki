@@ -47,6 +47,7 @@ Aquí documentare todas mis practicas de la asignatura de LTAW del curso 23-24
 * Procesador: i7-10870H
 * RAM: 16 GB
 * Memoria: SSD 1T
+* Trajeta grafica: NVIDIA GEFORCE RTX 3060
 #### SO
 Windos 11
 #### Perifericos
