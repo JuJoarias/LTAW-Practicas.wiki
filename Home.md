@@ -55,5 +55,5 @@ Windows 11
 * Ratón: SteelSeries Prime
 
 ### Enlaces
-[Linkedin](https://www.linkedin.com/in/juan-jos%C3%A9-arias-rojas-a768a7260/)
+[Linkedin](www.linkedin.com/in/juan-josé-arias-rojas-a768a7260)
 ### Licencias
