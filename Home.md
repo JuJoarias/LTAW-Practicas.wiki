@@ -38,8 +38,8 @@ Aquí documentare todas mis practicas de la asignatura de LTAW del curso 23-24
 
 | Trabajos  | Fechas |
 | ------------- | ------------- |
-| Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  |
+| Monitor baloncesto campamento de verano  | 2018-2023  |
+| Entrenador baloncesto  | 2018-2019  |
 
 ### Mi equipo
 #### Hardware
