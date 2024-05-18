@@ -20,3 +20,9 @@ Al utilizar el login, primero aparecera un popup que nos pedira el nombre de usu
 Tanto la informacion de los productos, sus nombres, precios, descripciones y stock al igual que los usuarios y sus contraseñas vienen dadas por el archivo **tienda.json**. 
 
 ![](https://github.com/JuJoarias/LTAW-Practicas/blob/main/P2/wiki/p2_jason.png)
+
+## Mejoras
+1. Mejoras de front-end (css)
+2. Sonidos cuando le das a comprar un elemento.
+3. Control de usuario con contraseña
+4. Control de errores (pagina 404)
