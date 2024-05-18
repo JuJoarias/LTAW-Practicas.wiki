@@ -15,3 +15,13 @@ Una vez damos click a alguno de los tres productos que se ofrecen se nos abre un
 En caso de que se intente buscar algún elemento que no pertenezca a la tienda saltara una pagina de error 404
 
 ![](https://github.com/JuJoarias/LTAW-Practicas/blob/main/P1/wiki/error.png)
+
+## Mejoras
+* Front-end
+1. Mejora de css
+2. Animaciones al pasar el raton encima de las imagenes
+3. Animaciones en los botones al pasar el raton
+4. Sonido cuando se da al boton de comprar
+
+* Back-end
+1. Control de errores (pagina 404)
