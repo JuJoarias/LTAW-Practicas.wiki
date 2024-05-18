@@ -8,4 +8,7 @@ Con el servidor arrancado, podemos entrar al navegador e introducir `http://loca
 ![](https://github.com/JuJoarias/LTAW-Practicas/blob/main/P4/wiki/p4.gif)
 
 ## Mejoras
-1. Mejora de front-end (css)
+1. Mejora de front-end(css)
+2. Sonido cada vez que se recibe un mensaje
+3. Mensajes del servidor cada vez que alguien se conecta o desconecta
+4. El chat siempre muestra quien mando cada mensaje
